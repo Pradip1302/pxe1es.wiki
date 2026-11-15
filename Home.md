@@ -101,6 +101,7 @@ Allows students to mark tasks as completed or pending. The system calculates ove
 - Input: Task completion status.
 - Output: Progress report.
 - Priority: High.
+
 3.2 Use Case Specifications
 Use Case: Create Study Plan
 - Actor: Student.
@@ -113,6 +114,8 @@ Main Flow:
 5. System creates milestones and weekly tasks.
 6. Student updates task completion status.
 Post-condition: Study plan is saved and progress can be tracked.
+
+
 4. External Interface Requirements
 4.1 User Interfaces
 The application will provide login, registration, dashboard, goal creation, roadmap, weekly task and progress tracking screens. The interface should be simple and user-friendly.
@@ -122,6 +125,7 @@ The application supports desktop computers, laptops, smartphones, tablets, keybo
 The system will interact with web browsers, backend servers, database management systems and chart libraries.
 4.4 Communication Interfaces
 The application will use HTTP/HTTPS for communication and JSON format for data exchange.
+
 5. Non-Functional Requirements
 5.1 Performance Requirements
 The application should load quickly and generate study roadmaps without unnecessary delays.
@@ -137,6 +141,7 @@ The application should be easy to update, modify and repair.
 The system should support an increasing number of students, goals and study tasks.
 5.7 Portability
 The application should work on different operating systems and devices through modern web browsers.
+
 6. System Models
 6.1 Use Case Diagram
 It represents the interaction between students and the application. Main activities include registration, login, creating goals, generating roadmaps, viewing weekly tasks and tracking progress.
@@ -159,6 +164,7 @@ It represents the order of communication between different components.
 Basic Sequence:
 
 Student → Login Page → Application Server → Database → Roadmap Generator → Student Dashboard.
+
 7. Data Requirements
 7.1 Data Description
 The system stores student details, academic goals, milestones, tasks and progress information.
@@ -182,6 +188,7 @@ The database will contain the following tables:
 - Tasks – Stores weekly study tasks.
 - Progress – Stores task completion information.
 Primary keys and foreign keys will maintain relationships between tables.
+
 8. Quality Attributes
 The system should maintain the following quality attributes:
 - Correctness: Generates proper study plans.
@@ -189,6 +196,7 @@ The system should maintain the following quality attributes:
 - Flexibility: Allows modification of goals and schedules.
 - Reusability: Allows reuse of common components.
 - Testability: Makes system testing easier.
+
 9. Constraints and Risks
 Constraints:
 - Active internet connection is required.
@@ -200,6 +208,7 @@ Possible Risks:
 - Unauthorized account access.
 - Incorrect study schedules.
 - Students may not update their task status regularly.
+
 10. Acceptance Criteria
 The project will be accepted when:
 - Students can register and log in successfully.
@@ -210,6 +219,7 @@ The project will be accepted when:
 - Progress is displayed through charts or percentages.
 - Student information is stored properly.
 - The application works on desktop and mobile browsers.
+
 11. Appendices
 Glossary:
 - Student: Person using the application.
