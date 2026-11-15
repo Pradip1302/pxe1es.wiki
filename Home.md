@@ -1,3 +1,9 @@
+## Project Overview
+
+Build a **web application called "Student Study Planner & Progress Tracker"** that helps students set learning/academic goals, get an auto-generated roadmap broken into milestones, receive weekly to-do lists, and track their progress visually. The system should be simple, clean, and usable by a non-technical student with minimal learning curve.
+
+
+
 Software Requirement Specification (SRS)
 Project Title: Student Study Planner & Progress Tracker
 1. Introduction
